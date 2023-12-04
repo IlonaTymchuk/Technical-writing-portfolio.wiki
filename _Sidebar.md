@@ -17,3 +17,12 @@
 * [Styles Pane options](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Styles-Pane-options)
 * [Style types](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Style-types)
 
+
+***
+
+### Swagger (OAS) Documentation Samples ###
+
+* [Meme Meister](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Meme-Meister)
+* [Stripe](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Stripe)
+
+### UML Diagrams ###
