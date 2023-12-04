@@ -1,4 +1,2 @@
 ### Skills ### 
-* Technical writing
-* Camtasia Studio
-* Screenpresso
+Technical writing, Camtasia Studio, Screenpresso
