@@ -36,7 +36,7 @@ Description
     
 #### Query Parameters ####
 
-|Parameter|Description|Type|Required|Note|
+|Parameter|Description|Type|Required|Notes|
 |:---|:---|:--- |:---|:---|
 |    |    |     |    |    |
 
@@ -48,8 +48,42 @@ Description
 
 #### Request body (for POST and PUT only) ####
 
-|Parameter|Description|Type|Required|Note|
+|Parameter|Description|Type|Required|Notes|
 |:---|:---|:--- |:---|:---|
 |    |    |     |    |    |
 
-#### Headers ####
+#### Sample Request ####
+
+```JSON
+{Method} http(s)://{domain}/resources?query1=value1&query2=value2 
+    
+Header1: Value1
+Header2: Value2 
+{
+"element1":value1,
+"element2":value2
+}
+```
+
+#### Response ####
+_Sometimes this information will be in an Objects section, and this section will just link to it._
+
+|Element|Description|Type|Notes|
+|:---|:---|:--- |:---|
+|    |    |     |    |
+
+#### Sample Response ####
+
+```JSON
+{
+       "element1":value1,
+       "element2":value2
+    }
+```
+
+#### Status Codes and Errors ####
+_Sometimes this information is general for the entire API._
+
+|Code|Description|Notes|
+|:---|:---|:--- |
+|    |    |     |
