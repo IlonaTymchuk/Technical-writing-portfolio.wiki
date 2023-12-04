@@ -20,7 +20,7 @@
 
 ***
 
-### Swagger (OAS) Documentation Samples ###
+### Swagger (OAS) Documentation ###
 
 * [Meme Meister](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Meme-Meister)
 * [Stripe](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Stripe)
