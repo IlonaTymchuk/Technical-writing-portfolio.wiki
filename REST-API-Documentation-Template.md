@@ -29,12 +29,27 @@
 Description
 
 #### URL ####
-    
-`{Method} http(s)://{domain}/resources`
 
+```yaml    
+{Method} http(s)://{domain}/resources
+```
     
 #### Query Parameters ####
 
 |Parameter|Description|Type|Required|Note|
 |:---|:---|:--- |:---|:---|
-|id|An ID of the song in the list|string|True|Includes 8 symbols|
+|    |    |     |    |    |
+
+#### Headers ####
+
+|Header name|Description|Required|Values|
+|:---|:---|:--- |:---|
+|    |    |     |    |
+
+#### Request body (for POST and PUT only) ####
+
+|Parameter|Description|Type|Required|Note|
+|:---|:---|:--- |:---|:---|
+|    |    |     |    |    |
+
+#### Headers ####
