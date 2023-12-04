@@ -28,33 +28,33 @@
 
 Description
 
-####URL####
+#### URL ####
     
     ```yaml
     {Method} http(s)://{domain}/resources
     ```
     
-####Query Parameters####
+#### Query Parameters ####
     
     
     | Parameter | Description | Type | Required | Notes |
     | --- | --- | --- | --- | --- |
     |  |  |  |  |  |
-####Headers####
+#### Headers ####
     
     
     | Header name | Description | Required | Values |
     | --- | --- | --- | --- |
     |  |  |  |  |
     
-####Request body (for POST and PUT only)####
+#### Request body (for POST and PUT only) ####
     
     
     | Element | Description | Type | Required | Notes |
     | --- | --- | --- | --- | --- |
     |  |  |  |  |  |
     
-####Sample Request####
+#### Sample Request ####
     
     ```json
     {Method} http(s)://{domain}/resources?query1=value1&query2=value2 
@@ -67,7 +67,7 @@ Description
     }
     ```
     
-####Response####
+#### Response ####
     
     <aside>
 
@@ -80,7 +80,7 @@ Description
     | --- | --- | --- | --- |
     |  |  |  |  |
     
-####Sample Response####
+#### Sample Response ####
     
     <aside>
 
@@ -96,7 +96,7 @@ Description
     }
     ```
     
-####Status Codes and Errors####
+#### Status Codes and Errors ####
     
     <aside>
 
