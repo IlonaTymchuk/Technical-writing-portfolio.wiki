@@ -1,5 +1,5 @@
 ### Menu ###
-[Welcome](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki)
+* [Welcome](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki)
 
 
 ***
