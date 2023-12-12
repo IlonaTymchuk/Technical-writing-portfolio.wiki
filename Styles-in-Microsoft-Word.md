@@ -6,28 +6,73 @@ Text styles help you to quickly format documents and give them a consistent and 
 
 > :memo: **Note:** Styles inherit their settings from the theme of the document. For more consistent work, we recommend you start formatting by [applying the theme](https://support.microsoft.com/en-us/office/apply-themes-55922445-1629-4a9f-ae63-1e2c1f295fdf).
 
-#### Table of contents
-- [Apply a style](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/_new#apply-a-style)
-- [Replace a style](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/_new#replace-a-style)
-- [Clear a style](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/_new#clear-a-style)
-- [Modify a style](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/_new#modify-a-style)
-- [Create a new style](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/_new#create-a-new-style)
-- [Customize styles display](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/_new#customize-styles-display)
-- [Delete a style](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/_new#delete-a-style)
-
 # Apply a style
 
 MS Word offers a lot of prebuilt styles, so instead of creating a new one, you may use one of them and then modify it. There are four ways to apply a style.
 
 ## Apply a style from the Home tab
 
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.1.png?raw=true" width="850" height="auto">
 
+1. Select the text you wish to format.
+1. On the **Home** tab, in the **Styles** group, locate the desired style in the gallery, and click on it.
+
+The selected style will now be applied to the highlighted text.
 
 ## Apply a style with a mini toolbar
 
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.2.png?raw=true" width="750" height="auto">
+
+1. Select the text you wish to format.
+1. On the formatting toolbar that appears, click **Styles**, to display all available styles.
+1. Click on the desired style.
+
+The selected text will be formatted with the chosen style.
+
 ## Apply a style with the Apply Styles pane
 
+Open the Apply Styles pane with one of the following methods:
+
+* On the Home tab, in the Styles group, expand the gallery and click Apply Styles.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.3.png?raw=true" width="550" height="auto">
+
+* Right-click anywhere in the document and on the mini toolbar open the **Style** menu, then click **Apply Styles**.
+* Press **Ctrl+Shift+S**.
+
+The Apply Styles pane will appear in the workspace.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.4.png?raw=true" width="250" height="auto">
+
+To apply a style to text:
+
+1. Select the text you want to format.
+1. In the **Style Name** list, click the desired style.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.5.png?raw=true" width="550" height="auto">
+
+The selected text will change according to the chosen style.
+
+> :memo: **Note:** The Apply Styles pane displays styles as plain text without a preview. For a preview, use one of the other style application methods.
+
 ## Apply a style with the Styles pane
+
+Open the Styles pane using one of the following methods:
+
+* On the Home tab, in the Styles group, click the Styles Dialogue Box Launcher.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="650" height="auto">
+
+* Press Alt+Shift+Ctrl+S.
+
+To apply a style:
+
+1. Select the text you need to format.
+1. Click on the necessary style in the list on the pane.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.7.png?raw=true" width="850" height="auto">
+
+The style will be applied to the selected text.
 
 # Replace a style
 
