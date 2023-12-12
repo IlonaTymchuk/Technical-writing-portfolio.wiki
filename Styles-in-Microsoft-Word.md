@@ -132,9 +132,34 @@ Sometimes, it's more efficient to modify an existing style than to create a new 
 
 ## Modify a style to match formatted text
 
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.1.png" width="850" height="auto">
 
+1. Select the text with the style you want to change.
+2. Modify the text formatting, such as font, size, color, alignment, etc.
+3. On the **Home** tab, in the **Styles** gallery, right-click on the style of the selected text.
+4. Click **Update to Match Selection**.
+
+The style settings will change, and when you apply it to another piece of text, the text format will change accordingly.
 
 ## Modify a style from scratch
+
+1. On the **Home** tab, in the **Styles** gallery, right-click on the style you want to change.
+2. On the menu that appears, click **Modify**.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.2.png" width="650" height="auto">
+
+3. In the Modify Style dialogue, in the Properties section, change style settings if needed.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.3.png" width="650" height="auto">
+
+|Property|Description|
+|:--|:--|
+|Name|Allows you to change the style’s name in the gallery.|
+|Style type|Available when you [create a new style](https://github.com/394a0d1461024c1d9b3e8b8f2db6938c?pvs=25#fde375c78890469cbfdfa2740f60b14f) only.|
+|Style based on|Sets a style whose attributes serve as the basis for the current one.|
+|Style for following paragraph|Determines the style of text when you press Enter after this paragraph.
+
+4. In the Formatting section of the dialogue make any changes to text format.|
 
 # Create a new style
 
