@@ -148,18 +148,51 @@ The style settings will change, and when you apply it to another piece of text, 
 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.2.png" width="650" height="auto">
 
-3. In the Modify Style dialogue, in the Properties section, change style settings if needed.
+3. In the **Modify Style** dialogue, in the **Properties** section, change style settings if needed.
 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.3.png" width="650" height="auto">
 
 |Property|Description|
 |:--|:--|
 |Name|Allows you to change the style’s name in the gallery.|
-|Style type|Available when you [create a new style](https://github.com/394a0d1461024c1d9b3e8b8f2db6938c?pvs=25#fde375c78890469cbfdfa2740f60b14f) only.|
+|Style type|Available when you [create a new style](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Styles-in-Microsoft-Word#create-a-new-style) only.
 |Style based on|Sets a style whose attributes serve as the basis for the current one.|
 |Style for following paragraph|Determines the style of text when you press Enter after this paragraph.
 
-4. In the Formatting section of the dialogue make any changes to text format.|
+4. In the **Formatting** section of the dialogue make any changes to text format.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.4.png" width="650" height="auto">
+
+> [!NOTE]
+> If you customize the style with the Character style type, paragraph settings are unavailable.
+
+5. In the **Preview** section, in the center of the dialogue, check what the current settings will look like.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.5.png" width="650" height="auto">
+
+> [!TIP]
+> If you need more formatting commands, click the Format button in the bottom-left corner. 
+> 
+> <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.6.png" width="100" height="auto">
+
+6. Select or clear **Add to the Styles gallery** to show or hide the style in the gallery accordingly.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.7.png" width="650" height="auto">
+
+7. Select **Automatically update** if you want the style settings to change automatically when you change the formatting of the text with this style in the document. 
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.8.png" width="650" height="auto">
+
+8. Choose where to apply changes:
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.9.png" width="650" height="auto">
+
+- **Only in this document:** Changes will apply only in the current document.
+- **New documents based on this template:** Changes will apply in the current document and all future documents created with the current template.
+
+9. Click **OK** to save changes or **Cancel** to undo them.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.10.png" width="650" height="auto">
 
 # Create a new style
 
