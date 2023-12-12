@@ -4,7 +4,8 @@ There are styles for any content you insert in the document: text, shapes, image
 
 Text styles help you to quickly format documents and give them a consistent and polished look. Also, they allow you to [use the Navigation pane](https://support.microsoft.com/en-us/office/use-the-navigation-pane-in-word-394787be-bca7-459b-894e-3f8511515e55) or [add a Table of Contents](https://support.microsoft.com/en-us/office/insert-a-table-of-contents-882e8564-0edb-435e-84b5-1d8552ccf0c0).
 
-> :memo: **Note:** Styles inherit their settings from the theme of the document. For more consistent work, we recommend you start formatting by [applying the theme](https://support.microsoft.com/en-us/office/apply-themes-55922445-1629-4a9f-ae63-1e2c1f295fdf).
+> [!NOTE]
+> Styles inherit their settings from the theme of the document. For more consistent work, we recommend you start formatting by [applying the theme](https://support.microsoft.com/en-us/office/apply-themes-55922445-1629-4a9f-ae63-1e2c1f295fdf).
 
 # Apply a style
 
@@ -44,6 +45,9 @@ The Apply Styles pane will appear in the workspace.
 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.4.png?raw=true" width="250" height="auto">
 
+> [!NOTE]
+> The Apply Styles pane displays styles as plain text without a preview. For a preview, use one of the other style application methods.
+
 To apply a style to text:
 
 1. Select the text you want to format.
@@ -53,15 +57,13 @@ To apply a style to text:
 
 The selected text will change according to the chosen style.
 
-> :memo: **Note:** The Apply Styles pane displays styles as plain text without a preview. For a preview, use one of the other style application methods.
-
 ## Apply a style with the Styles pane
 
 Open the Styles pane using one of the following methods:
 
 * On the Home tab, in the Styles group, click the Styles Dialogue Box Launcher.
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="650" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="550" height="auto">
 
 * Press Alt+Shift+Ctrl+S.
 
@@ -76,15 +78,61 @@ The style will be applied to the selected text.
 
 # Replace a style
 
+You may replace an applied style at any time.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/2.1.png?raw=true" width="650" height="auto">
+
+1. In the **Styles** gallery, right-click on the style you wish to replace.
+2. On the menu that appears, click **Select All Instances** to highlight all text with the chosen style.
+3. In the **Styles** gallery find the style you want to apply instead and click on it.
+
+The new style will replace the previous one.
+
 # Clear a style
+
+Clearing a style depends on your target text: you can either remove it from a single text segment or all instances throughout the document.
 
 ## Clear a single text formatting
 
+To remove all formatting from the single text segment, including styles, select the text and then:
+
+- On the **Home** tab, in the **Font** group, click **Clear formatting**.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/3.1.png" width="350" height="auto">
+
+- On the Home tab, in the Styles group, expand the Styles gallery and click Clear formatting.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/3.2.png" width="550" height="auto">
+
+- On the mini toolbar, click Styles to open the Styles gallery, then click Clear formatting.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/3.3.png" width="850" height="auto">
+
+Any of these options will return the text to its basic, unformatted appearance.
+
 ## Clear all instances of the style application
+
+To remove formatting all text segments with a particular style:
+
+1. On the **Home** tab, in the **Styles** group, click the **Styles** Dialogue Box Launcher.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="550" height="auto">
+
+2. On the **Styles** pane, right-click on the style, you wish to clear.
+
+3. Click **Clear Formatting of All Instances.**
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/3.4.png?raw=true" width="250" height="auto">
+
+The formatting of all text with this style will be reset to the default settings.
 
 # Modify a style
 
+Sometimes, it's more efficient to modify an existing style than to create a new one. For example, a table of contents uses built-in heading styles by default. So, it might be easier to change current heading styles than to customize the table to recognize additional ones. There are two ways to do this:
+
 ## Modify a style to match formatted text
+
+
 
 ## Modify a style from scratch
 
