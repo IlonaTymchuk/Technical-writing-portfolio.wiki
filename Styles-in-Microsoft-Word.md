@@ -195,6 +195,44 @@ The style settings will change, and when you apply it to another piece of text, 
 
 # Create a new style
 
+If you don't find a built-in style that suits your needs, you can create your own.
+
+> [!NOTE]
+> By default, the new style copies the formatting of the selected text. So you have two options: set up the text first and create a style based on it, or create a style first and then modify it.
+
+To create a style:
+
+1. Select the text you want to change.
+2. On the **Home** tab, in the **Styles** group, open the **Styles** gallery.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/5.1.png?raw=true" width="650" height="auto">
+
+3. On the expanded menu, click **Create a Style**.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/5.2.png?raw=true" width="650" height="auto">
+
+4. In the **Create New Style from Formatting** dialogue, change the **Name** of the style if needed.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/5.3.png?raw=true" width="350" height="auto">
+
+5. Click **Modify** to refine the style settings.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/5.4.png?raw=true" width="350" height="auto">
+
+6. In the **Properties** section of the dialogue, choose the Style type:
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/5.5.png?raw=true" width="650" height="auto">
+
+|Type|Sign|Description|
+|:--|:--|:--|
+|Character|a|Applies to individual letters or words, and affects only the font.|
+|Paragraph|¶|Applies to entire paragraphs, and affects both font and paragraph settings.|
+|Linked|<u>¶a</u>|Applies to both individual letters and paragraphs and affects both font and paragraph settings accordingly.|
+
+7. Adjust [[other settings]() in the dialogue if necessary.
+8. Click **OK** to save changes or **Cancel** to undo them.
+
+Once created, you’ll find your new in the Styles gallery.
 # Customize styles display
 
 ## Manage Styles pane options
