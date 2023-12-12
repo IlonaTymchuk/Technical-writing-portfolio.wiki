@@ -152,6 +152,7 @@ The style settings will change, and when you apply it to another piece of text, 
 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.3.png" width="650" height="auto">
 
+
 |Property|Description|
 |:--|:--|
 |Name|Allows you to change the style’s name in the gallery.|
@@ -171,9 +172,7 @@ The style settings will change, and when you apply it to another piece of text, 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.5.png" width="650" height="auto">
 
 > [!TIP]
-> If you need more formatting commands, click the Format button in the bottom-left corner. 
-> 
-> <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.6.png" width="100" height="auto">
+> If you need more formatting commands, click the Format button in the bottom-left corner. <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.6.png" width="100" height="auto">
 
 6. Select or clear **Add to the Styles gallery** to show or hide the style in the gallery accordingly.
 
