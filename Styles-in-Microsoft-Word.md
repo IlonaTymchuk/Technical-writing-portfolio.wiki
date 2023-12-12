@@ -229,7 +229,7 @@ To create a style:
 |Paragraph|¶|Applies to entire paragraphs, and affects both font and paragraph settings.|
 |Linked|<u>¶a</u>|Applies to both individual letters and paragraphs and affects both font and paragraph settings accordingly.|
 
-7. Adjust [[other settings]() in the dialogue if necessary.
+7. Adjust [[other settings](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Styles-in-Microsoft-Word#modify-a-style-from-scratch) in the dialogue if necessary.
 8. Click **OK** to save changes or **Cancel** to undo them.
 
 Once created, you’ll find your new in the Styles gallery.
