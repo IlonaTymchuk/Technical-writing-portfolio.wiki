@@ -233,9 +233,63 @@ To create a style:
 8. Click **OK** to save changes or **Cancel** to undo them.
 
 Once created, you’ll find your new in the Styles gallery.
+
 # Customize styles display
 
+Make the use of styles quicker and easier by customizing their display in the Styles gallery.
+
 ## Manage Styles pane options
+
+1. On the **Home** tab, in the **Styles** group, click the **Styles** Dialogue Box Launcher or press **Alt**+**Shift**+**Ctrl**+**S**.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="550" height="auto">
+
+2. On the **Styles** pane that appears, click **Options** to open the **Style Pane Options** dialogue.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.1.png?raw=true" width="350" height="auto">
+
+3. In the dialogue, customize the display of styles.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.9.png" width="550" height="auto">
+
+**Select styles to show.** Choose which styles you want to display in the styles list.
+
+|Option|Description|
+|:--|:--|
+|Recommended|Show only the styles marked as recommended.|
+|In use|Show only the styles applied to the text in the current document.|
+|In current document|Display only the styles inherited from the template of the document.|
+|All styles|Display every style, including the ones you’ve created.|
+
+**Select how list is sorted.** Set up the order of the styles in the list.
+
+|Option|Description|
+|:--|:--|
+|Alphabetical|Sort styles by their names in alphabetical order from A to Z.|
+|As Recommended|Sort styles based on their priority.|
+|Font|Sort styles by their font characteristics, grouping styles with similar font attributes.|
+|Based on|Sort styles by the name of the style they’re based on.|
+|By type|Sort the styles in order from character to paragraph type.|
+
+**Select formatting to show as styles.** Display direct font or paragraph formatting applied to the text in the document as a style in the list.
+
+|Option|Description|
+|:--|:--|
+|Paragraph level formatting|Show direct paragraph formatting as a style.|
+|Font formatting|Show direct font formatting as a style.|
+|Bullet and numbering formatting|Display direct bulleted and numbered list formatting as a style.|
+
+**Select how built-in style names are shown.** Choose how to display the names of the styles in the gallery.
+
+|Option|Description|
+|:--|:--|
+|Show next heading when previous level is used.|Display the next level heading style in the gallery only when the style of the heading previous level is applied.|
+|Hide built-in name when alternate name exists.|Display custom-made names of the styles if any exist.|
+
+> [!TIP]
+> It’s a general rule to use built-in styles as far as possible. However, if you are not sure that you’ll remember which style is for, you can [assign an alias](https://github.com/394a0d1461024c1d9b3e8b8f2db6938c?pvs=25#fdf335d7d6f9493eb8057db21e8206f4) to them in addition to their generic names. Then checking the Hide built-in name when alternate name exists, will display only an alias in the Styles list.
+
+
 
 ## Rearrange styles in the Recommended list
 
