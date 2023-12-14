@@ -250,7 +250,7 @@ Make the use of styles quicker and easier by customizing their display in the St
 
 3. In the dialogue, customize the display of styles.
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.9.png" width="550" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.9.png" width="450" height="auto">
 
 **Select styles to show.** Choose which styles you want to display in the styles list.
 
@@ -287,14 +287,125 @@ Make the use of styles quicker and easier by customizing their display in the St
 |Hide built-in name when alternate name exists.|Display custom-made names of the styles if any exist.|
 
 > [!TIP]
-> It’s a general rule to use built-in styles as far as possible. However, if you are not sure that you’ll remember which style is for, you can [assign an alias](https://github.com/394a0d1461024c1d9b3e8b8f2db6938c?pvs=25#fdf335d7d6f9493eb8057db21e8206f4) to them in addition to their generic names. Then checking the Hide built-in name when alternate name exists, will display only an alias in the Styles list.
+> It’s a general rule to use built-in styles as far as possible. However, if you are not sure that you’ll remember which style is for, you can [assign an alias](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Styles-in-Microsoft-Word#modify-a-style-from-scratch) to them in addition to their generic names. Then checking the **Hide built-in name when alternate name exists**, will display only an alias in the Styles list.
 
+4. Choose where to apply changes:
 
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.2.png?raw=true" width="450" height="auto">
+
+- **Only in this document:** Changes apply only in the current document.
+- **New documents based on this template:** Changes apply to the current document and all future documents created with this template.
+
+5. Click **OK** to apply settings or **Cancel** to undo them.
+
+If you click OK, the Styles gallery will update according to your settings.
 
 ## Rearrange styles in the Recommended list
 
+You can influence what styles to include in the recommended and in what order.
+
 ### Add or remove styles in the Recommended list
+
+1. On the **Home** tab, in the **Styles** group click the **Styles** Dialogue Box Launcher or press **Alt**+**Shift**+**Ctrl**+**S** to open the Styles pane.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="550" height="auto">
+
+2. On the pane, click the **Manage Styles** button. <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.10.png" width="50" height="auto">
+
+3. In the **Manage Styles** dialogue that appears, go to the **Recommend** tab.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.3.png?raw=true" width="450" height="auto">
+
+4. Select or clear **Show recommended styles only** to display recommended styles or all available styles.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.4.png?raw=true" width="450" height="auto">
+
+5. In the list of styles in the dialogue, select the style you want to add to the recommended or remove.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.5.png?raw=true" width="450" height="auto">
+
+6. In the **Set whether style shows when viewing recommended styles** click **Show** to add the style to the list of recommended or **Hide** - to remove it. 
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.6.png?raw=true" width="450" height="auto">
+
+7. Choose where to apply changes:
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.7.png?raw=true" width="450" height="auto">
+
+- **Only in this document:** Changes apply only in the current document.
+- **New documents based on this template:** Changes apply to the current document and all future documents created with this template.
+
+8. Click **OK** to apply settings or **Cancel** to undo them.
+
+If you click OK, the style will appear or disappear in the recommended list accordingly.
 
 ### Change the priority of the styles in the Recommended list
 
+1. On the **Home** tab, in the **Styles** group click the **Styles** Dialogue Box Launcher or press **Alt**+**Shift**+**Ctrl**+**S** to open the Styles pane.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="550" height="auto">
+
+2. On the pane, click the **Manage Styles** button. <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.10.png" width="50" height="auto">
+
+3. In the **Manage Styles** dialogue that appears, go to the **Recommend** tab.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.3.png?raw=true" width="450" height="auto">
+
+4. Select or clear **Show recommended styles only** to display recommended styles or all available styles.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.4.png?raw=true" width="450" height="auto">
+
+5. In the list of styles in the dialogue, select the style whose position you want to change.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.5.png?raw=true" width="450" height="auto">
+
+6. In the section **Set priority to use when sorting in recommended order** use the buttons to adjust the priority of the selected style:
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.8.png?raw=true" width="450" height="auto">
+
+|Option|Description|
+|:--|:--|
+|Move Up|Decreases the priority value, moving the style up in the list.|
+|Move Down|Increases the priority value, moving the style down in the list.|
+|Make Last|Places the style at the end of the list.|
+|Assign Value|Allows you to enter a specific priority value.|
+
+7. Choose where to apply changes:
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.7.png?raw=true" width="450" height="auto">
+
+- **Only in this document:** Changes apply only in the current document.
+- **New documents based on this template:** Changes apply to the current document and all future documents created with this template.
+
+8. Click **OK** to apply settings or **Cancel** to undo them.
+
+If you click OK, the Recommended list will update according to your settings.
+
 # Delete a style
+
+Once the style has been created, you can delete it from the document at any time.
+
+1. On the **Home** tab, in the **Styles** group click the **Styles** Dialogue Box Launcher or press **Alt**+**Shift**+**Ctrl**+**S** to open the Styles pane.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="550" height="auto">
+
+2. On the pane, click the **Manage Styles** button. <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.10.png" width="50" height="auto">
+
+3. In the **Manage Styles** dialogue that appears, go to the **Edit** tab.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/7.1.png?raw=true" width="450" height="auto">
+
+4. In the list of styles in the dialogue, select the style you want to delete and click **Delete**.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/7.2.png?raw=true" width="450" height="auto">
+
+5. Choose where to apply changes:
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.7.png?raw=true" width="450" height="auto">
+
+- **Only in this document:** Changes apply only in the current document.
+- **New documents based on this template:** Changes apply to the current document and all future documents created with this template.
+
+6. Click **OK** to apply settings or **Cancel** to undo them.
+
+Clicking OK will remove the style from both the Styles gallery and the entire document.
