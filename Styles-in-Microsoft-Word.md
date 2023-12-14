@@ -2,7 +2,7 @@ Styles in MS Word are the templates of the formatting. They allow you to apply s
 
 There are styles for any content you insert in the document: text, shapes, images, tables, etc. In this section, we will talk about text styles.
 
-Text styles help you to quickly format documents and give them a consistent and polished look. Also, they allow you to [use the Navigation pane](https://support.microsoft.com/en-us/office/use-the-navigation-pane-in-word-394787be-bca7-459b-894e-3f8511515e55) or [add a Table of Contents](https://support.microsoft.com/en-us/office/insert-a-table-of-contents-882e8564-0edb-435e-84b5-1d8552ccf0c0).
+Text styles help you to quickly format documents and give them a consistent and polished look. Also, they allow you to use [the Navigation pane](https://support.microsoft.com/en-us/office/use-the-navigation-pane-in-word-394787be-bca7-459b-894e-3f8511515e55) and add [a Table of Contents](https://support.microsoft.com/en-us/office/insert-a-table-of-contents-882e8564-0edb-435e-84b5-1d8552ccf0c0).
 
 > [!NOTE]
 > Styles inherit their settings from the theme of the document. For more consistent work, we recommend you start formatting by [applying the theme](https://support.microsoft.com/en-us/office/apply-themes-55922445-1629-4a9f-ae63-1e2c1f295fdf).
@@ -16,7 +16,8 @@ MS Word offers a lot of prebuilt styles, so instead of creating a new one, you m
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.1.png?raw=true" width="850" height="auto">
 
 1. Select the text you wish to format.
-1. On the **Home** tab, in the **Styles** group, locate the desired style in the gallery, and click on it.
+
+2. On the **Home** tab, in the **Styles** group, locate the desired style in the gallery, and click on it.
 
 The selected style will now be applied to the highlighted text.
 
@@ -25,8 +26,10 @@ The selected style will now be applied to the highlighted text.
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.2.png?raw=true" width="750" height="auto">
 
 1. Select the text you wish to format.
-1. On the formatting toolbar that appears, click **Styles**, to display all available styles.
-1. Click on the desired style.
+
+2. On the formatting toolbar that appears, click **Styles**, to display all available styles.
+
+3. Click on the desired style.
 
 The selected text will be formatted with the chosen style.
 
@@ -34,12 +37,13 @@ The selected text will be formatted with the chosen style.
 
 Open the Apply Styles pane with one of the following methods:
 
-* On the Home tab, in the Styles group, expand the gallery and click Apply Styles.
+- On the **Home** tab, in the **Styles** group, expand the gallery and click **Apply Styles**.
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.3.png?raw=true" width="550" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.3.png?raw=true" width="450" height="auto">
 
-* Right-click anywhere in the document and on the mini toolbar open the **Style** menu, then click **Apply Styles**.
-* Press **Ctrl+Shift+S**.
+- Right-click anywhere in the document and on the mini toolbar open the **Style** menu, then click **Apply Styles**.
+
+- Press **Ctrl**+**Shift**+**S**.
 
 The Apply Styles pane will appear in the workspace.
 
@@ -51,9 +55,10 @@ The Apply Styles pane will appear in the workspace.
 To apply a style to text:
 
 1. Select the text you want to format.
-1. In the **Style Name** list, click the desired style.
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.5.png?raw=true" width="550" height="auto">
+2. In the **Style Name** list, click the desired style.
+
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.5.png?raw=true" width="450" height="auto">
 
 The selected text will change according to the chosen style.
 
@@ -61,16 +66,17 @@ The selected text will change according to the chosen style.
 
 Open the Styles pane using one of the following methods:
 
-* On the Home tab, in the Styles group, click the Styles Dialogue Box Launcher.
+- On the **Home** tab, in the **Styles** group, click the **Styles** Dialogue Box Launcher.
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="550" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="450" height="auto">
 
-* Press Alt+Shift+Ctrl+S.
+- Press **Alt**+**Shift**+**Ctrl**+**S**.
 
 To apply a style:
 
 1. Select the text you need to format.
-1. Click on the necessary style in the list on the pane.
+
+2. Click on the necessary style in the list on the pane.
 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.7.png?raw=true" width="850" height="auto">
 
@@ -83,7 +89,9 @@ You may replace an applied style at any time.
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/2.1.png?raw=true" width="650" height="auto">
 
 1. In the **Styles** gallery, right-click on the style you wish to replace.
+
 2. On the menu that appears, click **Select All Instances** to highlight all text with the chosen style.
+
 3. In the **Styles** gallery find the style you want to apply instead and click on it.
 
 The new style will replace the previous one.
@@ -100,11 +108,11 @@ To remove all formatting from the single text segment, including styles, select 
 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/3.1.png" width="350" height="auto">
 
-- On the Home tab, in the Styles group, expand the Styles gallery and click Clear formatting.
+- On the **Home** tab, in the **Styles** group, expand the **Styles** gallery and click **Clear formatting**.
 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/3.2.png" width="550" height="auto">
 
-- On the mini toolbar, click Styles to open the Styles gallery, then click Clear formatting.
+- On the mini toolbar, click **Styles**, then click **Clear formatting**.
 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/3.3.png" width="850" height="auto">
 
@@ -120,7 +128,7 @@ To remove formatting all text segments with a particular style:
 
 2. On the **Styles** pane, right-click on the style, you wish to clear.
 
-3. Click **Clear Formatting of All Instances.**
+3. Click **Clear Formatting of All Instances**.
 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/3.4.png?raw=true" width="250" height="auto">
 
@@ -135,22 +143,26 @@ Sometimes, it's more efficient to modify an existing style than to create a new 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.1.png" width="850" height="auto">
 
 1. Select the text with the style you want to change.
+
 2. Modify the text formatting, such as font, size, color, alignment, etc.
+
 3. On the **Home** tab, in the **Styles** gallery, right-click on the style of the selected text.
+
 4. Click **Update to Match Selection**.
 
-The style settings will change, and when you apply it to another piece of text, the text format will change accordingly.
+The style settings will change, and when you apply this style to another piece of text, the text format will change accordingly.
 
 ## Modify a style from scratch
 
 1. On the **Home** tab, in the **Styles** gallery, right-click on the style you want to change.
+
 2. On the menu that appears, click **Modify**.
 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.2.png" width="650" height="auto">
 
 3. In the **Modify Style** dialogue, in the **Properties** section, change style settings if needed.
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.3.png" width="650" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.3.png" width="450" height="auto">
 
 
 |Property|Description|
@@ -162,36 +174,37 @@ The style settings will change, and when you apply it to another piece of text, 
 
 4. In the **Formatting** section of the dialogue make any changes to text format.
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.4.png" width="650" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.4.png" width="450" height="auto">
 
 > [!NOTE]
 > If you customize the style with the Character style type, paragraph settings are unavailable.
 
 5. In the **Preview** section, in the center of the dialogue, check what the current settings will look like.
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.5.png" width="650" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.5.png" width="450" height="auto">
 
 > [!TIP]
-> If you need more formatting commands, click the Format button in the bottom-left corner. <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.6.png" width="100" height="auto">
+> If you need more formatting commands, click the **Format** button in the bottom-left corner. <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.6.png" width="100" height="auto">
 
 6. Select or clear **Add to the Styles gallery** to show or hide the style in the gallery accordingly.
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.7.png" width="650" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.7.png" width="450" height="auto">
 
 7. Select **Automatically update** if you want the style settings to change automatically when you change the formatting of the text with this style in the document. 
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.8.png" width="650" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.8.png" width="450" height="auto">
 
 8. Choose where to apply changes:
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.9.png" width="650" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.9.png" width="450" height="auto">
 
 - **Only in this document:** Changes will apply only in the current document.
+
 - **New documents based on this template:** Changes will apply in the current document and all future documents created with the current template.
 
 9. Click **OK** to save changes or **Cancel** to undo them.
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.10.png" width="650" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/4.10.png" width="450" height="auto">
 
 # Create a new style
 
@@ -203,13 +216,14 @@ If you don't find a built-in style that suits your needs, you can create your ow
 To create a style:
 
 1. Select the text you want to change.
+
 2. On the **Home** tab, in the **Styles** group, open the **Styles** gallery.
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/5.1.png?raw=true" width="650" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/5.1.png?raw=true" width="450" height="auto">
 
 3. On the expanded menu, click **Create a Style**.
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/5.2.png?raw=true" width="650" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/5.2.png?raw=true" width="450" height="auto">
 
 4. In the **Create New Style from Formatting** dialogue, change the **Name** of the style if needed.
 
@@ -219,9 +233,9 @@ To create a style:
 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/5.4.png?raw=true" width="350" height="auto">
 
-6. In the **Properties** section of the dialogue, choose the Style type:
+6. In the **Properties** section of the dialogue, select the **Style type**:
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/5.5.png?raw=true" width="650" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/5.5.png?raw=true" width="450" height="auto">
 
 |Type|Sign|Description|
 |:--|:--|:--|
@@ -230,6 +244,7 @@ To create a style:
 |Linked|<u>¶a</u>|Applies to both individual letters and paragraphs and affects both font and paragraph settings accordingly.|
 
 7. Adjust [other settings](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Styles-in-Microsoft-Word#modify-a-style-from-scratch) in the dialogue if necessary.
+
 8. Click **OK** to save changes or **Cancel** to undo them.
 
 Once created, you’ll find your new in the Styles gallery.
@@ -294,6 +309,7 @@ Make the use of styles quicker and easier by customizing their display in the St
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.2.png?raw=true" width="450" height="auto">
 
 - **Only in this document:** Changes apply only in the current document.
+
 - **New documents based on this template:** Changes apply to the current document and all future documents created with this template.
 
 5. Click **OK** to apply settings or **Cancel** to undo them.
@@ -308,9 +324,9 @@ You can influence what styles to include in the recommended and in what order.
 
 1. On the **Home** tab, in the **Styles** group click the **Styles** Dialogue Box Launcher or press **Alt**+**Shift**+**Ctrl**+**S** to open the Styles pane.
 
-<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="550" height="auto">
+<img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="450" height="auto">
 
-2. On the pane, click the **Manage Styles** button. <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.10.png" width="50" height="auto">
+2. On the pane, click the **Manage Styles** button. <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.10.png" width="30" height="auto">
 
 3. In the **Manage Styles** dialogue that appears, go to the **Recommend** tab.
 
@@ -333,6 +349,7 @@ You can influence what styles to include in the recommended and in what order.
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.7.png?raw=true" width="450" height="auto">
 
 - **Only in this document:** Changes apply only in the current document.
+
 - **New documents based on this template:** Changes apply to the current document and all future documents created with this template.
 
 8. Click **OK** to apply settings or **Cancel** to undo them.
@@ -345,7 +362,7 @@ If you click OK, the style will appear or disappear in the recommended list acco
 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="550" height="auto">
 
-2. On the pane, click the **Manage Styles** button. <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.10.png" width="50" height="auto">
+2. On the pane, click the **Manage Styles** button. <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.10.png" width="30" height="auto">
 
 3. In the **Manage Styles** dialogue that appears, go to the **Recommend** tab.
 
@@ -375,6 +392,7 @@ If you click OK, the style will appear or disappear in the recommended list acco
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.7.png?raw=true" width="450" height="auto">
 
 - **Only in this document:** Changes apply only in the current document.
+
 - **New documents based on this template:** Changes apply to the current document and all future documents created with this template.
 
 8. Click **OK** to apply settings or **Cancel** to undo them.
@@ -389,7 +407,7 @@ Once the style has been created, you can delete it from the document at any time
 
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/1.6.png?raw=true" width="550" height="auto">
 
-2. On the pane, click the **Manage Styles** button. <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.10.png" width="50" height="auto">
+2. On the pane, click the **Manage Styles** button. <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.10.png" width="30" height="auto">
 
 3. In the **Manage Styles** dialogue that appears, go to the **Edit** tab.
 
@@ -404,6 +422,7 @@ Once the style has been created, you can delete it from the document at any time
 <img src="https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/6.7.png?raw=true" width="450" height="auto">
 
 - **Only in this document:** Changes apply only in the current document.
+
 - **New documents based on this template:** Changes apply to the current document and all future documents created with this template.
 
 6. Click **OK** to apply settings or **Cancel** to undo them.
