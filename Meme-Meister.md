@@ -68,7 +68,7 @@ The response produces MIME type image/jpeg, which means the schema is of type fi
 
 This GET request will return a list of meme IDs and captions. No images are returned. If you want to get an image, then you use the ID to make a call to the other GET request.
 
-### Request:
+### Request
 
 ```json
 GET https://dev.mememeister.com/v1/meme?q=grass
@@ -78,7 +78,7 @@ The q parameter is a search term and is optional. If used, it will filter the re
 
 Security is OAuth with the read scope only.
 
-### Response:
+### Response
 
 The 200 code response returns JSON like this:
 
@@ -102,7 +102,7 @@ Create a definitions section with a schema for this.
 
 This GET request will return a JPEG given a meme ID.
 
-### Request:
+### Request
 
 ```json
 GET https://dev.mememeister.com/v1/meme/543
@@ -118,7 +118,7 @@ The response is identical to the POST response: it returns a JPEG file.
 
 This DELETE request will delete a meme with the specified ID.
 
-### Request:
+### Request
 
 ```json
 DELETE https://dev.mememeister.com/v1/meme/543
