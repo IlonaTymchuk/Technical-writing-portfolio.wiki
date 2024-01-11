@@ -47,5 +47,49 @@ To add it to your OAS file:
 
 ## Create a usage record
 
+If you keep scrolling down, you will see the first API request, which is to create a usage record [https://stripe.com/docs/api/usage_records/create?lang=curl](https://stripe.com/docs/api/usage_records/create?lang=curl).
 
+Follow these steps to add your first path:
 
+1. Under the security section, add a paths key.
+2. Look at the right side, under the curl tab. Note that the URL is: [https://api.stripe.com/v1/subscription_items/si_DAyhPiOTjrdfTv/usage_records](https://api.stripe.com/v1/subscription_items/si_DAyhPiOTjrdfTv/usage_records). In this case, the **http://api.stripe.com/** is the host, the ** v1** is the base URL, and the path is **subscription_items/si_DAyhPiOTjrdfTv/usage_records**. However, **si_DAyhPiOTjrdfTv** is clearly an ID, not part of the API. Because it follows **subscription_items**, it will be a subscription item ID. So the path needs to include that ID. Use this as your path:
+
+```yaml
+/subscription_items/{subscription_item}/usage_records:
+```
+3. Next, notice that above the curl sample, it says that the method is **POST**, so add the post method.
+4. Copy the description from the documentation.
+5. Now add a parameters key. The curl command has -d with the format x=y, which is called formData. This is like query parameters, but in the POST body.
+6. Add the first parameter, which is the ID. It will have a name of **subscription_item**, an in of **path**, a required of **true**, a type of **string**, and a description of The ID of the subscription item for this usage record.
+7. The second parameter is quantity. It will have an in value of **formData**, and a type of **string**. Take the description from the documentation. Set it as required.
+8. Now add similar parameters for action and timestamp. Note that these are optional.
+9. Note that action is an **enumeration** with specific values. Add this to the action section to specify that.
+10. Finally, add the response by adding a responses section under the parameters section of the post section. Then add a key of **200** and a description of **Successful** response. It returns a usage record object, so add a schema key and a **$ref** that points to that object.
+
+## List all subscription item period summaries
+
+Scroll down again, and you will see the second request, which is List all subscription item period summaries. To understand what some of the parameters mean, read the section on Pagination: [https://stripe.com/docs/api/pagination?lang=curl](https://stripe.com/docs/api/pagination?lang=curl)
+
+Follow these steps to create the second request:
+
+1. Copy everything from your first path **/subscription_items/{subscription_item}/usage_records** and paste it below that section to create the second path.
+2. To get the path name, look at the URL of curl sample request. It has the same host and base URL, so we just need everything between that and the question mark. Rename the path to be **/subscription_items/{subscription_item}/usage_record_summaries**
+3. If you look at the curl sample, you will **-G**, which means GET, so change post to get.
+4. Change the description to match the documentation.
+5. Look under **Parameters** in the documentation to find the parameters. Leave the description of the **subscription_item** parameter the same, since it is identical to the first API request.
+6. Add an **ending_before** parameter with an in of **query**, a required of **false** (it’s optional), and a type of **string**. Finally, copy the description from the documentation.
+7. Add a **limit** parameter. You should be able to figure out its in, required, and type. In addition, you can add a maximum and minimum.
+8. Copy the **ending_before** parameter and add it to the end of the parameters list. Change its name to starting_after and update its description. (Everything else is the same.)
+9. For the response, you will need to create a new object in the definitions section. Let’s call it **usageRecordSummary**. First, change the schema to:
+
+```yaml
+$ref: '#/definitions/usageRecordSummary'
+```
+
+10. Now create it in the definitions section. For the description, use the documentation.
+11. The best way to figure out what goes into this object is to look at the curl example. There are four properties: **object**, **url**, **has_more**, and **data**.
+12. object is a **string** with a value of "**list**". You can copy the object from usageRecord, but change the **enum** value.
+13. url is a **string** that refers to the URL of these summaries. So have a description of URL of the subscription item summaries.
+14. has_more is a **boolean** that is described here: [https://stripe.com/docs/api/pagination?lang=curl#pagination-has_more](https://stripe.com/docs/api/pagination?lang=curl#pagination-has_more)
+15. data should refer to an array of new objects. You can tell it’s an array because of the square brackets in the sample. This means that it will be of type **array**, and it will refer to a new object, which you can add to definitions. You can call this new object **usageRecordData**. 
+16. From here, see if you can figure out how to create the usageRecordData object by looking at the curl sample. The types are either **strings** or **integers**. (Except period, which will be of type **object**.) The start value is set to** null** in the example (meaning, no value at all), but assume that one is an **integer**. 
