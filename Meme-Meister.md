@@ -1,11 +1,11 @@
 > [!NOTE]
 > This project involves creating OAS documentation as part of the [Learn Swagger and the Open API Specification](https://www.udemy.com/course/learn-swagger-and-the-open-api-specification/) course. Even though the task was for OAS 2.0, I completed it using the latest OAS 3.0 version.
 
-# Link to the project on Swagger
+# Project on Swagger
 
 [https://app.swaggerhub.com/apis/Tymchuk/MemeMeister/0.1.0#/](https://app.swaggerhub.com/apis/Tymchuk/MemeMeister/0.1.0#/)
 
-# Description of the task
+# Task description
 
 Imagine you are working for a company called MemeMeister. They have an API where you give it an image and some text, and it superimposes the image on the text and returns a new image. This is very useful in creating memes.
 
