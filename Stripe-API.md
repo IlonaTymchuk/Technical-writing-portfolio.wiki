@@ -1,11 +1,11 @@
 > [!NOTE]
 > This project involves creating OAS documentation as part of the [Learn Swagger and the Open API Specification](https://www.udemy.com/course/learn-swagger-and-the-open-api-specification/) course. Even though the task was for OAS 2.0, I completed it using the latest OAS 3.0 version.
 
-# Link to the project on Swagger
+# Project on Swagger
 
 [https://app.swaggerhub.com/apis/IlonaTymchuk/StripeUsageRecords/2023-10-16](https://app.swaggerhub.com/apis/IlonaTymchuk/StripeUsageRecords/2023-10-16)
 
-# Description of the task
+# Task description
 
 Stripe is a company that has an API for credit card transactions. Online companies often use it as a way to charge their customers. Customers will enter credit card information at a company’s website, and then the company’s servers will make calls to the Stripe API to make those transactions happen. This way, the companies do not need to set up relationships with credit card companies. Stripe is used by a very large number of companies and handles billions of dollars every year.
 
