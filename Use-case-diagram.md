@@ -1,6 +1,6 @@
 ![](https://github.com/IlonaTymchuk/Technical-writing-portfolio/blob/main/LMS%20Usecase.drawio.png?raw=true)
 
-The diagram illustrates the use cases inside the current Learning Management System (LMS).
+The diagram illustrates the use cases inside the Learning Management System (LMS).
 
 # Actors
 
