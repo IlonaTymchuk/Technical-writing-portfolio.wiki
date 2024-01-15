@@ -19,3 +19,7 @@
 
 * [Project on Swagger](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Stripe#link-to-the-project-on-swagger)
 * [Task description](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Stripe#description-of-the-task)
+
+# [Use case UML diagram](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Use-case-diagram)
+
+# [Activity UML diagram](https://github.com/IlonaTymchuk/Technical-writing-portfolio/wiki/Activity-UML-diagram)
