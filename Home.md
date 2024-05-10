@@ -1,6 +1,6 @@
 Hello!
 
-Welcome to my portfolio.
+Welcome to my portfolio!
 
 As an instructional designer and technical writer with 9+ years of experience, I have a strong background in creating user guides, tutorials, screencasts, and e-learning simulations. My strength lies in making complex concepts easy to understand and complex procedures - easy to follow, reducing the need for support requests.
 
